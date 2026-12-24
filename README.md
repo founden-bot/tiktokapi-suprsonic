@@ -11,7 +11,7 @@ Browser-based TikTok scrapers require installing Playwright + Chromium, harvesti
 ## Install
 
 ```bash
-pip install tiktokapi-suprsonic
+pip install git+https://github.com/founden-bot/tiktokapi-suprsonic.git
 export SUPRSONIC_API_KEY=omk_...
 ```
 
