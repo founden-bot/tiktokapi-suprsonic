@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tiktokapi-suprsonic"
+version = "0.1.0"
+description = "Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Suprsonic", email = "support@suprsonic.ai" }]
+keywords = [
+    "tiktok",
+    "tiktokapi",
+    "tiktok-api",
+    "tiktok-downloader",
+    "tiktok-transcript",
+    "tiktok-captions",
+    "tiktok-scraper",
+    "video-downloader",
+    "transcription",
+    "subtitles",
+    "cloud-server",
+    "suprsonic",
+]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Video",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.scripts]
+tiktokapi-suprsonic = "tiktokapi_suprsonic.cli:main"
+
+[project.urls]
+Homepage = "https://suprsonic.ai/integrations/tiktok-api?utm_source=tiktokapi&utm_medium=pypi"
+Pricing = "https://suprsonic.ai/plans?utm_source=tiktokapi&utm_medium=pypi"
+Source = "https://github.com/founden-bot/tiktokapi-suprsonic"
+Issues = "https://github.com/founden-bot/tiktokapi-suprsonic/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tiktokapi_suprsonic"]
+
+[tool.hatch.build.targets.sdist]
+include = ["tiktokapi_suprsonic/", "tests/test_tiktokapi.py", "README.md", "LICENSE"]
