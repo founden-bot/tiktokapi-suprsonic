@@ -76,7 +76,7 @@ tiktokapi-suprsonic "https://www.tiktok.com/@nasa/video/7720719284049022221" --t
 | Action | Credits | Prepaid balance rate |
 |---|---|---|
 | Video metadata, built-in captions, or profile listing | 1 credit | **$2 / 1,000** (from $25 balance) |
-| Download MP4 video (up to 3 hours) | 3 credits | $33 to $37.50 / 1,000 on packs |
+| Download MP4 video (up to 12 hours) | 3 credits | $33 to $37.50 / 1,000 on packs |
 | Download MP3 audio only | 2 credits | $22 to $25 / 1,000 on packs |
 | Transcribe audio directly from URL (speaker labels + timestamps) | 3 credits (first 10 min) | +1 cr per extra 2 min |
 | Generate SRT or WebVTT subtitles | 2 credits (first 10 min) | +1 cr per extra 2 min |
