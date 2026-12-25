@@ -1,12 +1,25 @@
-# tiktokapi-suprsonic
+# TikTok video download API for Python, without watermark
 
-Cloud-ready Python client for TikTok videos, captions, profiles, transcription, and SRT/WebVTT subtitles, with **zero Playwright, zero Chromium, zero `ms_token` cookies, zero residential proxies, and zero runtime dependencies**.
+`tiktokapi-suprsonic` downloads TikTok videos by link, as MP4 or only the sound as MP3. The file is the stream TikTok's own player plays, which has no watermark. The same
+package reads captions, lists a profile's videos and transcribes. It is a Python client of a hosted API, so it works from a server or a serverless
+function: no browser to install, no `ms_token`, no cookies, no proxies.
+
+```python
+from tiktokapi_suprsonic import TikTokApi
+
+with TikTokApi() as api:
+    api.video(url="https://www.tiktok.com/@nasa/video/7720719284049022221").download(output_dir="tiktoks")
+```
+
+Coming from [TikTokApi](https://github.com/davidteather/TikTok-Api)? `TikTokApi`, `api.video()` and `api.user()` are here under the same names. That library drives a real
+browser, and on servers TikTok often answers it like this, which is what this package is for:
 
 ```
 TikTokApi.exceptions.EmptyResponseException: TikTok returned an empty response. They are detecting you're a bot
 ```
 
-Browser-based TikTok scrapers require installing Playwright + Chromium, harvesting fresh `ms_token` cookies, and paying for residential proxies, and still break frequently on AWS, GCP, Azure, Vercel, Render, and Docker. `tiktokapi-suprsonic` keeps a familiar `TikTokApi` / `api.video()` / `api.user()` interface backed by [Suprsonic's hosted video API](https://suprsonic.ai/apis/video-download?utm_source=tiktokapi&utm_medium=readme).
+Not on Python? The same API takes the link with
+[one POST request](https://suprsonic.ai/apis/video-download?utm_source=tiktokapi&utm_medium=readme) from any language.
 
 ## Install
 
@@ -15,7 +28,7 @@ pip install tiktokapi-suprsonic
 export SUPRSONIC_API_KEY=omk_...
 ```
 
-New accounts start with **25 free credits** (no credit card required, enough for 25 caption/profile lookups or 8 MP4 downloads): [get a free API key](https://suprsonic.ai/get-api-key?utm_source=tiktokapi&utm_medium=readme).
+A key comes with **25 free credits** once your email is confirmed (no card, enough for 8 videos or 25 caption or profile lookups): [get a free API key](https://suprsonic.ai/get-api-key?utm_source=tiktokapi&utm_medium=readme).
 
 ## Download a TikTok video or fetch captions
 

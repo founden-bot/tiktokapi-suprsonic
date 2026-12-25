@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "tiktokapi-suprsonic"
-version = "0.1.0"
-description = "Cloud-ready Python TikTok video, captions, profile, and transcription client without Playwright, Chromium, ms_token, cookies, or residential proxies."
+version = "0.1.1"
+description = "TikTok video download API for Python: videos without watermark as MP4 or MP3, captions, profiles and transcripts, from any server. No browser, ms_token, cookies or proxies. Same names as TikTokApi."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
